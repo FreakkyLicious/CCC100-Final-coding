@@ -1,2 +1,5 @@
 # CCC100-Final-coding
-Felix Sylvino
+Felix Abellanosa
+
+i shouldve read the instructions a little closer
+😓    
