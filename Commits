@@ -1,0 +1,31 @@
+1. Create initial Duck Hunter sketch
+
+Set up processing of window size, and screen 
+states like Title screen, Game, and results
+
+
+2. added title screen and game interface
+
+Created title screen to introduce users the 
+main objective, play button, score for the 
+users goal, attempts count limit, then results 
+screen with a desginated if text depending on
+the score, and a try again button.
+
+3. duck spawns positions, and speed
+
+created an if active mechanic for when ducks 
+should spawn, updates for ducks positions for 
+every miss and hits, and speed that changes 
+every update
+
+4. duck drawing,
+
+Drew the duck using shapes, colors, and coordinates.
+
+
+
+
+
+
+
