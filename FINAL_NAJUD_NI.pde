@@ -242,7 +242,7 @@ boolean hitDuck(float px, float py) {
 // triggerrs
 void mousePressed() {
 
-  // titlee
+  // checks if start button is clicked in state 0
   if (gameState == 0) {
 
     if (mouseX > 300 && mouseX < 500 &&
