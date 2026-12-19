@@ -1,7 +1,7 @@
 /*
   PROJECT TITLE: Duck Hunter
   By: Felix Sylvino D. Abellanosa
-  December 15 2026
+  December 17 2026
 
   i love games, and one of my beloved child hood is duck hunt. 
   an NES an 8bit game.. Aim the gun and start shooting. thats what
