@@ -10,7 +10,10 @@ Created title screen to introduce users the
 main objective, play button, score for the 
 users goal, attempts count limit, then results 
 screen with a desginated if text depending on
-the score, and a try again button.
+the score, and a try again button also drew the
+background with a basic blue sky, a yellow sun, 
+and green grass. no trees tho, its a little 
+too much shapes
 
 3. duck spawns positions, and speed
 
@@ -19,13 +22,60 @@ should spawn, updates for ducks positions for
 every miss and hits, and speed that changes 
 every update
 
-4. duck drawing,
+4. duck drawing
 
-Drew the duck using shapes, colors, and coordinates.
+Drew the duck using shapes ellipse for the body head
+wings but tringle for the beck, aswell as colors, 
+using coordinates
 
+5. mouse cursor turns to a gun sight
 
+just to visualize and make it feel like users
+are using a gun
 
+6. shooting mechanics for points and misses
 
+made it a boolean wether the mouse is in the range 
+the duck which lists if hit or miss
+
+7. 0st state screen
+
+checks if users at state 0 has clicked the 
+start button, if yes then switch players to screen
+1 and start players at score 0 attempt 0 and 
+spawn ducks set to active
+
+8. 1st state screen
+
+scores +1 on attempts if users misses to click
+the ducks, and if users did manage to hit the duck
++1 to the score. and if attempt manages to reach 
+max attempts switch to game state 2
+
+9. result screen
+
+on game state 2 presents a button to try again, 
+checks if players hit the button, players are brought
+back to state 1, and try again with score and attempt
+set to 0
+
+10. result screen again
+
+on game state 2 again, also shows the results of the player
+states that the is game over, then reads the score, 
+if 25 shows the 2 result, if score is more than 
+or equal to 20 shows 1 result if else like not 
+anywhere from if statements displays 0 which 
+suggests to try again aww :( also shows draws the 
+try again button that brings players back to state 1
+
+11. parameters 
+
+used parameters because the game draws 2 buttons
+instead of identical codes so for each button
+it would just make the lines in the code longer, 
+using parameters would just tell the line perform
+the line with parameters to easily shorten the code
 
 
 
